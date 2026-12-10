@@ -9,6 +9,7 @@ namespace MagePal\Reindex\Controller\Adminhtml\Indexer;
 
 use Exception;
 use Magento\Backend\App\Action\Context;
+use Magento\Framework\App\Action\HttpPostActionInterface;
 use Magento\Framework\Exception\InputException;
 use Magento\Framework\Exception\LocalizedException;
 use Magento\Framework\Indexer\IndexerInterface;
@@ -16,7 +17,7 @@ use Magento\Indexer\Model\IndexerFactory;
 use MagePal\Reindex\Controller\Adminhtml\Indexer;
 use MagePal\Reindex\Api\StrategyInterface;
 
-class ReindexOnTheFly extends Indexer
+class ReindexOnTheFly extends Indexer implements HttpPostActionInterface
 {
 
     /** @var IndexerInterface  */

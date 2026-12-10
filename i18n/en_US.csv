@@ -2,6 +2,6 @@
 "Composer Version","Composer Version"
 "Configuration","Configuration"
 "Please select indexers.","Please select indexers."
-"Reindex %1 indexer(s).","Reindex %1 indexer(s)."
+"Reindex triggered for %1 indexer(s).","Reindex triggered for %1 indexer(s)."
 "We couldn't reindex because of an error.","We couldn't reindex because of an error."
 "Reindex","Reindex"
